@@ -1,0 +1,5 @@
+I developed a simple Recipe App using React in Visual Studio Code. I set up the project using npx and used GitHub Copilot to assist with generating code.
+
+I created sample recipe data and displayed the recipes in a list on the main page. I added a detail component that shows ingredients and instructions when a recipe is selected.
+
+I also implemented a search feature that allows users to filter recipes by name. This project demonstrates basic React components, state management, and AI-assisted code development.
